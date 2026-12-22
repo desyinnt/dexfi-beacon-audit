@@ -1,0 +1,316 @@
+{
+ "checked": "2026-12-22 17:05:31",
+ "example_drain": {
+  "received": {
+   "AVNT": {
+    "amount": 1.208493432959003,
+    "token": "0x696f9436b67233384889472cd7cd58a6fb5df4f1"
+   },
+   "CLANKER": {
+    "amount": 1.900953252395868,
+    "token": "0x1bc0c42215582d5a085795f4badbac3ff36d1bcb"
+   },
+   "CLIZA": {
+    "amount": 521.6558769202525,
+    "token": "0x290f057a2c59b95d8027aa4abf31782676502071"
+   },
+   "DRB": {
+    "amount": 1135894.8982185028,
+    "token": "0x3ec2156d4c0a9cbdab4a016633b7bcf6a8d68ea2"
+   },
+   "ESHARE": {
+    "amount": 48.19049793260342,
+    "token": "0xb7c10146ba1b618956a38605ab6496523d450871"
+   },
+   "FAI": {
+    "amount": 121.61381570835752,
+    "token": "0xb33ff54b9f7242ef1593d2c9bcd8f9df46c77935"
+   },
+   "LMTS": {
+    "amount": 3.2410562337068027,
+    "token": "0x9eadbe35f3ee3bf3e28180070c429298a1b02f93"
+   },
+   "PLAZM": {
+    "amount": 14275.640288695562,
+    "token": "0xa1fbb38bf486b97108aa87e92008187ca06998f6"
+   },
+   "SYND": {
+    "amount": 4.414567515477131,
+    "token": "0x11dc28d01984079b7efe7763b533e6ed9e3722b9"
+   },
+   "TIBBIR": {
+    "amount": 392757.9191169852,
+    "token": "0xa4a2e2ca3fbfe21aed83471d28b6f65a233c6e00"
+   },
+   "VIRTUAL": {
+    "amount": 37.598626840793244,
+    "token": "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b"
+   },
+   "WETH": {
+    "amount": 17.068808433560623,
+    "token": "0x4200000000000000000000000000000000000006"
+   },
+   "ZRO": {
+    "amount": 0.2738252004300946,
+    "token": "0x6985884c4392d348587b19cb9eaaf157f13271cd"
+   }
+  },
+  "tx": "0x471688e5fd9eba8fce53f3d012dc05d6213e5a7af0403ff6bb0a0fdc83d84487"
+ },
+ "owner_swaps": [
+  {
+   "chain": "base",
+   "new_implementation": [],
+   "owners_added": [
+    "0x801999a6654e03a158bdfb909dffe5f6c9644817"
+   ],
+   "owners_removed": [
+    "0x21f4dd6c491e04874f19f6bc4fc1a3d0e661ca39"
+   ],
+   "safe": "0x781388759eacb9892f60d77d9a99c9be2f7f4ada",
+   "sender": "0x5c5baf14d3f210e2cd1ff159ce74ce58d714fa01",
+   "signers": [
+    "0x21f4dd6c491e04874f19f6bc4fc1a3d0e661ca39",
+    "0x776e9df67667cb568f0e7951f74347fd985d615b"
+   ],
+   "time": "2026-12-21 00:26:17",
+   "tx": "0xfcc27eb772436b0c299e57b004e03e5ef236580c3cad78501cc257533e844de9"
+  },
+  {
+   "chain": "base",
+   "new_implementation": [],
+   "owners_added": [
+    "0x9dff54c6b45da1edaa5f331193e3fc01937c80cb"
+   ],
+   "owners_removed": [
+    "0x776e9df67667cb568f0e7951f74347fd985d615b"
+   ],
+   "safe": "0x76e1736ea8cda4d0ed4923b8e119586716c5725f",
+   "sender": "0x801999a6654e03a158bdfb909dffe5f6c9644817",
+   "signers": [
+    "0x776e9df67667cb568f0e7951f74347fd985d615b",
+    "0x801999a6654e03a158bdfb909dffe5f6c9644817"
+   ],
+   "time": "2026-12-21 00:28:49",
+   "tx": "0xc846034039722c36e0d1cb9fad532f2648f331f654440c342eac241c238288fe"
+  },
+  {
+   "chain": "arb",
+   "new_implementation": [],
+   "owners_added": [
+    "0x801999a6654e03a158bdfb909dffe5f6c9644817"
+   ],
+   "owners_removed": [
+    "0x21f4dd6c491e04874f19f6bc4fc1a3d0e661ca39"
+   ],
+   "safe": "0x781388759eacb9892f60d77d9a99c9be2f7f4ada",
+   "sender": "0x5c5baf14d3f210e2cd1ff159ce74ce58d714fa01",
+   "signers": [
+    "0x21f4dd6c491e04874f19f6bc4fc1a3d0e661ca39",
+    "0x776e9df67667cb568f0e7951f74347fd985d615b"
+   ],
+   "time": "2026-12-21 00:49:24",
+   "tx": "0xbdc476e915d06bb289231e976f0bad115d0d53dfe655080e91a711fb68aaf932"
+  },
+  {
+   "chain": "arb",
+   "new_implementation": [],
+   "owners_added": [
+    "0x9dff54c6b45da1edaa5f331193e3fc01937c80cb"
+   ],
+   "owners_removed": [
+    "0x776e9df67667cb568f0e7951f74347fd985d615b"
+   ],
+   "safe": "0x76e1736ea8cda4d0ed4923b8e119586716c5725f",
+   "sender": "0x801999a6654e03a158bdfb909dffe5f6c9644817",
+   "signers": [
+    "0x776e9df67667cb568f0e7951f74347fd985d615b",
+    "0x801999a6654e03a158bdfb909dffe5f6c9644817"
+   ],
+   "time": "2026-12-21 00:50:56",
+   "tx": "0x9a13eeee8a9e02a77dc69f9f9e7c774eea9df08178314b605868f3b68d33ac07"
+  }
+ ],
+ "received_on_base": [
+  {
+   "address": "0x4200000000000000000000000000000000000006",
+   "amount": 87.45980750900164,
+   "token": "WETH",
+   "transactions": 23
+  },
+  {
+   "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+   "amount": 2396.154913,
+   "token": "USDC",
+   "transactions": 13
+  },
+  {
+   "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+   "amount": 0.00742523,
+   "token": "cbBTC",
+   "transactions": 8
+  },
+  {
+   "address": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+   "amount": 312.73854455399373,
+   "token": "AERO",
+   "transactions": 2
+  }
+ ],
+ "safe_now": {
+  "arb": {
+   "owners": [
+    "0x6668a6c1309075eb513b6c555be95e8679d875b9",
+    "0x801999a6654e03a158bdfb909dffe5f6c9644817",
+    "0x9dff54c6b45da1edaa5f331193e3fc01937c80cb"
+   ],
+   "threshold": 2
+  },
+  "base": {
+   "owners": [
+    "0x6668a6c1309075eb513b6c555be95e8679d875b9",
+    "0x801999a6654e03a158bdfb909dffe5f6c9644817",
+    "0x9dff54c6b45da1edaa5f331193e3fc01937c80cb"
+   ],
+   "threshold": 2
+  },
+  "eth": {
+   "owners": [
+    "0x6668a6c1309075eb513b6c555be95e8679d875b9",
+    "0x9dff54c6b45da1edaa5f331193e3fc01937c80cb",
+    "0x801999a6654e03a158bdfb909dffe5f6c9644817"
+   ],
+   "threshold": 2
+  }
+ },
+ "upgrades": [
+  {
+   "chain": "base",
+   "new_implementation": [
+    "0x9bd3fd4ec268854a4bbc15845c804e7dcacd7a01"
+   ],
+   "owners_added": [],
+   "owners_removed": [],
+   "safe": "0x76e1736ea8cda4d0ed4923b8e119586716c5725f",
+   "sender": "0xfa959bbbf772fd5cbe56d840e68ab64820ea1d9f",
+   "signers": [
+    "0x21f4dd6c491e04874f19f6bc4fc1a3d0e661ca39",
+    "0x776e9df67667cb568f0e7951f74347fd985d615b"
+   ],
+   "time": "2026-12-20 20:47:17",
+   "tx": "0x31e5a23307bb663c7e8da2da416cbba65c71659b793cf68a376ed0600f574fb4"
+  },
+  {
+   "chain": "base",
+   "new_implementation": [
+    "0xa05f71e1bbb73448222979a940b408840f61760d"
+   ],
+   "owners_added": [],
+   "owners_removed": [],
+   "safe": "0x76e1736ea8cda4d0ed4923b8e119586716c5725f",
+   "sender": "0xfa959bbbf772fd5cbe56d840e68ab64820ea1d9f",
+   "signers": [
+    "0x21f4dd6c491e04874f19f6bc4fc1a3d0e661ca39",
+    "0x776e9df67667cb568f0e7951f74347fd985d615b"
+   ],
+   "time": "2026-12-20 20:57:33",
+   "tx": "0x33226c64ef26243d10d7e9c4d23dd2ccaaa05d27d8f7771527a76a0bcddee217"
+  },
+  {
+   "chain": "base",
+   "new_implementation": [
+    "0xf3e01349e682a6943c23325ef7b28cba1153cbf8"
+   ],
+   "owners_added": [],
+   "owners_removed": [],
+   "safe": "0x76e1736ea8cda4d0ed4923b8e119586716c5725f",
+   "sender": "0xfa959bbbf772fd5cbe56d840e68ab64820ea1d9f",
+   "signers": [
+    "0x21f4dd6c491e04874f19f6bc4fc1a3d0e661ca39",
+    "0x776e9df67667cb568f0e7951f74347fd985d615b"
+   ],
+   "time": "2026-12-20 22:25:58",
+   "tx": "0x96f9444133f7264e9e4f8039cdcd7828c1fc3640280c663fc16f01c71a229f72"
+  },
+  {
+   "chain": "base",
+   "new_implementation": [
+    "0x7aa53d95d65612d31cabd02ccae800f9297f79d1"
+   ],
+   "owners_added": [],
+   "owners_removed": [],
+   "safe": "0x76e1736ea8cda4d0ed4923b8e119586716c5725f",
+   "sender": "0x801999a6654e03a158bdfb909dffe5f6c9644817",
+   "signers": [
+    "0x6668a6c1309075eb513b6c555be95e8679d875b9",
+    "0x801999a6654e03a158bdfb909dffe5f6c9644817"
+   ],
+   "time": "2026-12-21 01:26:31",
+   "tx": "0x429e2f5a3fc677fa7f6a103172624656020777405a77e85c23150d54bb1d59d3"
+  },
+  {
+   "chain": "arb",
+   "new_implementation": [
+    "0x5a7ddd9fe2c4182cdb5532ac6df22fb41f2a4457"
+   ],
+   "owners_added": [],
+   "owners_removed": [],
+   "safe": "0x76e1736ea8cda4d0ed4923b8e119586716c5725f",
+   "sender": "0xfa959bbbf772fd5cbe56d840e68ab64820ea1d9f",
+   "signers": [
+    "0x21f4dd6c491e04874f19f6bc4fc1a3d0e661ca39",
+    "0x776e9df67667cb568f0e7951f74347fd985d615b"
+   ],
+   "time": "2026-12-20 20:49:47",
+   "tx": "0x07dd43e7d8b2fae5f34bed5ef03707fc9dd411b4edd1c03ba581234980f638c9"
+  },
+  {
+   "chain": "arb",
+   "new_implementation": [
+    "0x67da604477ff6df431b9b19a0bac30d291dbef5b"
+   ],
+   "owners_added": [],
+   "owners_removed": [],
+   "safe": "0x76e1736ea8cda4d0ed4923b8e119586716c5725f",
+   "sender": "0xfa959bbbf772fd5cbe56d840e68ab64820ea1d9f",
+   "signers": [
+    "0x21f4dd6c491e04874f19f6bc4fc1a3d0e661ca39",
+    "0x776e9df67667cb568f0e7951f74347fd985d615b"
+   ],
+   "time": "2026-12-20 21:02:40",
+   "tx": "0xbc8f28af3cd9b9d2ce9e85c4b3ef89c3d10ac2a111cabb109dc37bd7362c5396"
+  },
+  {
+   "chain": "arb",
+   "new_implementation": [
+    "0x3029e92950d8a848fa960a1c5e7b052010e1bb14"
+   ],
+   "owners_added": [],
+   "owners_removed": [],
+   "safe": "0x76e1736ea8cda4d0ed4923b8e119586716c5725f",
+   "sender": "0xfa959bbbf772fd5cbe56d840e68ab64820ea1d9f",
+   "signers": [
+    "0x21f4dd6c491e04874f19f6bc4fc1a3d0e661ca39",
+    "0x776e9df67667cb568f0e7951f74347fd985d615b"
+   ],
+   "time": "2026-12-21 00:46:51",
+   "tx": "0xaea42b37143e30777fb4aeaada0776a2e602ce96fc7e3850ae1456ed7f32b116"
+  },
+  {
+   "chain": "arb",
+   "new_implementation": [
+    "0x185dc5abc150f862bd0dde2c6cfae97eeb50426a"
+   ],
+   "owners_added": [],
+   "owners_removed": [],
+   "safe": "0x76e1736ea8cda4d0ed4923b8e119586716c5725f",
+   "sender": "0x801999a6654e03a158bdfb909dffe5f6c9644817",
+   "signers": [
+    "0x6668a6c1309075eb513b6c555be95e8679d875b9",
+    "0x801999a6654e03a158bdfb909dffe5f6c9644817"
+   ],
+   "time": "2026-12-21 01:29:55",
+   "tx": "0xfc24a986c502a52c1f46f990f30bc452d10dd047a5b5b80c6ea3aa59ba9841cf"
+  }
+ ]
+}
